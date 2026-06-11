@@ -3,28 +3,64 @@
   "WorkspaceRootPath": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\collections.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\home\\collections.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\home\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\wwwroot\\css\\admin-style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\wwwroot\\css\\admin-style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\user\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\user\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\delivery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -39,14 +75,6 @@
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\reviews.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\reviews.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -59,20 +87,8 @@
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\mailingpanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\mailingpanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -107,18 +123,6 @@
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\models\\promocode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\wwwroot\\css\\admin-style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\wwwroot\\css\\admin-style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\home\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -137,10 +141,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|solutionrelative:vesnastore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{578516C1-A417-5570-C122-3E51177BF894}|VesnaStore\\VesnaStore.csproj|c:\\users\\foget\\desktop\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0439\\vesnastore\\vesnastore\\views\\home\\cookies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -224,119 +224,167 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 34,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAAL8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T16:46:42.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "VesnaStore\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "VesnaStore\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAANsBAAAAAAAAAAAowP8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:45:16.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Edit.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Edit.cshtml",
               "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Edit.cshtml",
               "RelativeToolTip": "VesnaStore\\Views\\Admin\\Edit.cshtml",
-              "ViewState": "AgIAABQCAAAAAAAAAAAiwDcCAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-21T07:00:18.6Z"
+              "WhenOpened": "2026-05-21T07:00:18.6Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Categories.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Categories.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Categories.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Categories.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Categories.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAABkBAAAAAAAAAAAwwD4BAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-21T06:56:04.779Z"
+              "WhenOpened": "2026-05-04T15:20:35.417Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Brand.cs",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Brand.cs",
-              "RelativeDocumentMoniker": "VesnaStore\\Models\\Brand.cs",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Brand.cs",
-              "RelativeToolTip": "VesnaStore\\Models\\Brand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T06:54:36.329Z"
+              "DocumentIndex": 3,
+              "Title": "script.js",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\js\\script.js",
+              "RelativeDocumentMoniker": "VesnaStore\\wwwroot\\js\\script.js",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\js\\script.js",
+              "RelativeToolTip": "VesnaStore\\wwwroot\\js\\script.js",
+              "ViewState": "AgIAAGoCAAAAAAAAAIAwwIACAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-24T13:32:31.605Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Orders.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Orders.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Orders.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Orders.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Orders.cshtml",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAqwDYAAAAhAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "Catalog.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Catalog.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Catalog.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Catalog.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Home\\Catalog.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAIAwwIcAAACaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-19T17:54:24.443Z"
+              "WhenOpened": "2026-05-04T14:40:36.739Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "OrderItem.cs",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\OrderItem.cs",
-              "RelativeDocumentMoniker": "VesnaStore\\Models\\OrderItem.cs",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\OrderItem.cs",
-              "RelativeToolTip": "VesnaStore\\Models\\OrderItem.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T17:53:59.83Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "Orders.cs",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Orders.cs",
-              "RelativeDocumentMoniker": "VesnaStore\\Models\\Orders.cs",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Orders.cs",
-              "RelativeToolTip": "VesnaStore\\Models\\Orders.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAIwCgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T17:53:51.527Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "Review.cs",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Review.cs",
-              "RelativeDocumentMoniker": "VesnaStore\\Models\\Review.cs",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Review.cs",
-              "RelativeToolTip": "VesnaStore\\Models\\Review.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wB0AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T16:05:57.601Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 6,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Create.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Create.cshtml",
               "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Create.cshtml",
               "RelativeToolTip": "VesnaStore\\Views\\Admin\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-19T15:52:04.432Z"
+              "WhenOpened": "2026-05-19T15:52:04.432Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "PromoCode.cs",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\PromoCode.cs",
-              "RelativeDocumentMoniker": "VesnaStore\\Models\\PromoCode.cs",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\PromoCode.cs",
-              "RelativeToolTip": "VesnaStore\\Models\\PromoCode.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T08:51:14.503Z"
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwEUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T07:50:09.49Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 2,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "VesnaStore\\wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "VesnaStore\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAALAAAAAAAAAAAAASwLIAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-24T13:32:12.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Collections.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Collections.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Collections.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Collections.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Home\\Collections.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwA4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T18:13:01.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwHIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T13:31:52.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Media.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Media.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Media.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Media.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Media.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwEgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:03:09.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "PromoCodes.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\PromoCodes.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\PromoCodes.cshtml",
@@ -348,32 +396,91 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-24T13:31:52.442Z",
-              "EditorCaption": ""
+              "DocumentIndex": 29,
+              "Title": "PromoCode.cs",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\PromoCode.cs",
+              "RelativeDocumentMoniker": "VesnaStore\\Models\\PromoCode.cs",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\PromoCode.cs",
+              "RelativeToolTip": "VesnaStore\\Models\\PromoCode.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T08:51:14.503Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Media.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Media.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Media.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Media.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Media.cshtml",
+              "DocumentIndex": 33,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "VesnaStore\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Review.cs",
+              "RelativeToolTip": "VesnaStore\\Models\\Review.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T16:05:57.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "VesnaStore\\Models\\Orders.cs",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Orders.cs",
+              "RelativeToolTip": "VesnaStore\\Models\\Orders.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:53:51.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "VesnaStore\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\OrderItem.cs",
+              "RelativeToolTip": "VesnaStore\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:53:59.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwDYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T17:54:24.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "VesnaStore\\Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Models\\Brand.cs",
+              "RelativeToolTip": "VesnaStore\\Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:54:36.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Categories.cshtml",
+              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Categories.cshtml",
+              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Categories.cshtml",
+              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Categories.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-21T07:03:09.172Z"
+              "WhenOpened": "2026-05-21T06:56:04.779Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 18,
               "Title": "Reviews.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Reviews.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Reviews.cshtml",
@@ -385,7 +492,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "MailingPanel.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\MailingPanel.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\MailingPanel.cshtml",
@@ -394,18 +501,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-05-19T08:43:15.887Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Index.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Admin\\Index.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Admin\\Index.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Admin\\Index.cshtml",
-              "ViewState": "AgIAACgAAAAAAAAAAAAwwGEAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-19T07:50:09.49Z"
             },
             {
               "$type": "Document",
@@ -433,31 +528,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "script.js",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\js\\script.js",
-              "RelativeDocumentMoniker": "VesnaStore\\wwwroot\\js\\script.js",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\js\\script.js",
-              "RelativeToolTip": "VesnaStore\\wwwroot\\js\\script.js",
-              "ViewState": "AgIAAI8AAAAAAAAAAAAiwJ4AAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-04-24T13:32:31.605Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "style.css",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\css\\style.css",
-              "RelativeDocumentMoniker": "VesnaStore\\wwwroot\\css\\style.css",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\css\\style.css",
-              "RelativeToolTip": "VesnaStore\\wwwroot\\css\\style.css",
-              "ViewState": "AgIAAPAHAAAAAAAAAAAIwAAIAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-04-24T13:32:12.04Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 39,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\_ViewImports.cshtml",
@@ -470,7 +540,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
               "Title": "Error.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Shared\\Error.cshtml",
@@ -478,25 +548,11 @@
               "RelativeToolTip": "VesnaStore\\Views\\Shared\\Error.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-10T11:52:39.442Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-10T11:52:39.442Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AdminController.cs",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\AdminController.cs",
-              "RelativeDocumentMoniker": "VesnaStore\\Controllers\\AdminController.cs",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\AdminController.cs",
-              "RelativeToolTip": "VesnaStore\\Controllers\\AdminController.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAqwCIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T13:45:16.02Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 28,
               "Title": "CartController.cs",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "VesnaStore\\Controllers\\CartController.cs",
@@ -508,7 +564,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 27,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "VesnaStore\\Controllers\\HomeController.cs",
@@ -520,20 +576,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Details.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Details.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Details.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Home\\Details.cshtml",
-              "ViewState": "AgIAAP0AAAAAAAAAAAAiwBYBAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-04T15:20:35.417Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 13,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Program.cs",
               "RelativeDocumentMoniker": "VesnaStore\\Program.cs",
@@ -541,8 +584,7 @@
               "RelativeToolTip": "VesnaStore\\Program.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAqwB0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T14:11:47.743Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-24T14:11:47.743Z"
             },
             {
               "$type": "Document",
@@ -594,7 +636,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "Delivery.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Delivery.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Delivery.cshtml",
@@ -602,8 +644,7 @@
               "RelativeToolTip": "VesnaStore\\Views\\Home\\Delivery.cshtml",
               "ViewState": "AgIAAAQAAAAAAAAAAAAiwCkAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-04T08:33:36.399Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-04T08:33:36.399Z"
             },
             {
               "$type": "Document",
@@ -619,7 +660,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 14,
               "Title": "Profile.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\User\\Profile.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\User\\Profile.cshtml",
@@ -627,8 +668,7 @@
               "RelativeToolTip": "VesnaStore\\Views\\User\\Profile.cshtml",
               "ViewState": "AgIAADsDAAAAAAAAAAAiwE8DAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-10T11:56:22.561Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-10T11:56:22.561Z"
             },
             {
               "$type": "Document",
@@ -644,20 +684,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Collections.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Collections.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Collections.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Collections.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Home\\Collections.cshtml",
-              "ViewState": "AgIAABEAAAAAAAAAAAAiwCIAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-24T18:13:01.969Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "_AdminLayout.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Shared\\_AdminLayout.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Shared\\_AdminLayout.cshtml",
@@ -669,31 +696,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAALQAAAAAAAAAAADwv9YAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-24T16:46:42.729Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Catalog.cshtml",
-              "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Catalog.cshtml",
-              "RelativeDocumentMoniker": "VesnaStore\\Views\\Home\\Catalog.cshtml",
-              "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Home\\Catalog.cshtml",
-              "RelativeToolTip": "VesnaStore\\Views\\Home\\Catalog.cshtml",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAqwLQAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-04T14:40:36.739Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Cart\\Index.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Cart\\Index.cshtml",
@@ -717,7 +720,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 23,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "VesnaStore\\Views\\Account\\Login.cshtml",
@@ -729,19 +732,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 12,
               "Title": "admin-style.css",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\css\\admin-style.css",
               "RelativeDocumentMoniker": "VesnaStore\\wwwroot\\css\\admin-style.css",
               "ToolTip": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\wwwroot\\css\\admin-style.css",
               "RelativeToolTip": "VesnaStore\\wwwroot\\css\\admin-style.css",
-              "ViewState": "AgIAAJUDAAAAAAAAAAAIwLcDAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAHgDAAAAAAAAAAAAwH4DAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-05-05T04:29:56.72Z"
+              "WhenOpened": "2026-05-05T04:29:56.72Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 17,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "VesnaStore\\Controllers\\AccountController.cs",
@@ -749,8 +753,7 @@
               "RelativeToolTip": "VesnaStore\\Controllers\\AccountController.cs",
               "ViewState": "AgIAAHMAAAAAAAAAAAAqwIYAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T13:44:52.783Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-24T13:44:52.783Z"
             },
             {
               "$type": "Document",
@@ -790,7 +793,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 25,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "VesnaStore\\Data\\AppDbContext.cs",
@@ -862,7 +865,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 26,
               "Title": "UserController.cs",
               "DocumentMoniker": "C:\\Users\\foget\\Desktop\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041D\u042B\u0419\\VesnaStore\\VesnaStore\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "VesnaStore\\Controllers\\UserController.cs",

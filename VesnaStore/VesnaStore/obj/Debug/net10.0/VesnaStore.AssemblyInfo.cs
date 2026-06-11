@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VesnaStore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d8e6eef413c1c551b56d31a04c4bdb40533dc288")]
 [assembly: System.Reflection.AssemblyProductAttribute("VesnaStore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VesnaStore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

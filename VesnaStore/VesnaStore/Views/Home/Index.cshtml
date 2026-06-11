@@ -36,7 +36,16 @@
                          data-price="@item.Price"
                          data-cat="@(item.Category?.Name ?? "Без категории")"
                          data-desc="@item.Description"
-                         data-additional="@item.AdditionalImages">
+                         data-additional="@item.AdditionalImages"
+                         data-sxa="@(item.StartX_A ?? 0)" data-sya="@(item.StartY_A ?? 0)"
+                         data-exa="@(item.EndX_A ?? 0)" data-eya="@(item.EndY_A ?? 0)"
+                         data-mxa="@(item.TextX_A ?? 0)" data-mya="@(item.TextY_A ?? 0)" data-vala="@item.SizeValueA"
+                         data-sxb="@(item.StartX_B ?? 0)" data-syb="@(item.StartY_B ?? 0)"
+                         data-exb="@(item.EndX_B ?? 0)" data-eyb="@(item.EndY_B ?? 0)"
+                         data-mxb="@(item.TextX_B ?? 0)" data-myb="@(item.TextY_B ?? 0)" data-valb="@item.SizeValueB"
+                         data-sxc="@(item.StartX_C ?? 0)" data-syc="@(item.StartY_C ?? 0)"
+                         data-exc="@(item.EndX_C ?? 0)" data-eyc="@(item.EndY_C ?? 0)"
+                         data-mxc="@(item.TextX_C ?? 0)" data-myc="@(item.TextY_C ?? 0)" data-valc="@item.SizeValueC">
 
                         @* КНОПКА ИЗБРАННОГО *@
                         <button class="wishlist-heart @(isLiked ? "active" : "")"
@@ -45,7 +54,7 @@
                             <i class="@(isLiked ? "fa-solid" : "fa-regular") fa-heart"></i>
                         </button>
 
-                        <div class="product-image-box" onclick="openV2Modal(this.closest('.product-card'))" style="cursor: pointer;">
+                        <div class="product-image-box" style="cursor: pointer;">
                             <img src="@item.ImageURL" alt="@item.Title">
                         </div>
 
@@ -53,7 +62,7 @@
                             <span class="product-category">
                                 @(item.Category?.Name?.ToUpper() ?? "БЕЗ КАТЕГОРИИ")
                             </span>
-                            <h3 class="product-title" onclick="openV2Modal(this.closest('.product-card'))" style="cursor: pointer;">@item.Title</h3>
+                            <h3 class="product-title" style="cursor: pointer;">@item.Title</h3>
 
                             @* ДИНАМИЧЕСКИЙ РЕЙТИНГ ИЗ БД *@
                             <div class="product-rating">
@@ -98,7 +107,7 @@
     <section class="container py-100" id="about" style="border-top: 1px solid #f4f4f4; background: #fafafa; border-radius: 50px 50px 0 0;">
         <div class="about-grid" style="align-items: center;">
             <div class="about-image">
-                <img src="https://i.ibb.co/XZ6Nq9nF/123.avif"
+                <img src="https://i.ibb.co/zL8WYDs/MG-1852.jpg"
                      style="width: 100%; border-radius: 30px; box-shadow: 0 30px 60px rgba(0,0,0,0.12);" alt="О магазине">
             </div>
             <div class="about-text">

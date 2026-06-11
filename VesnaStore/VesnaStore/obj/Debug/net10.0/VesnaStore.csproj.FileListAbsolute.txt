@@ -736,8 +736,6 @@ C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\Ve
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\bundle\VesnaStore.styles.css
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\projectbundle\VesnaStore.bundle.scp.css
-C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\d2s9bvgip6-{0}-dzcjxcnwua-dzcjxcnwua.gz
-C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4va4fcirb9-{0}-rlx15hmjkm-rlx15hmjkm.gz
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\81bf9e09mj-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6n2in213hy-{0}-bqjiyaj88i-bqjiyaj88i.gz
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\hxtfm7s076-{0}-c2jlpeoesf-c2jlpeoesf.gz
@@ -812,4 +810,7 @@ C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\Ve
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.pdb
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.genruntimeconfig.cache
 C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\ref\VesnaStore.dll
-C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wsuvwxjwzc-{0}-1me4swonf0-1me4swonf0.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.sourcelink.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\d2s9bvgip6-{0}-mrio4yznfe-mrio4yznfe.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wsuvwxjwzc-{0}-hcxx5tcp8p-hcxx5tcp8p.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4va4fcirb9-{0}-p3xk3ctml5-p3xk3ctml5.gz

@@ -17,6 +17,11 @@
         margin-top: 15px;
     }
 
+    #sizeProductImage {
+        width: 100% !important; /* Принудительно растягиваем на весь контейнер */
+        height: auto !important;
+        display: block;
+    }
     /* Фикс для полей замеров на мобилке */
     @@media (max-width: 768px) {
         .size-inputs-mobile-fix {
@@ -481,23 +486,20 @@
         labelsContainer.innerHTML = '';
 
         drawnLines.forEach(line => {
+            // Линии всегда в процентах, это правильно
             const svgLine = `<line x1="${line.sX}%" y1="${line.sY}%" x2="${line.eX}%" y2="${line.eY}%" stroke="#DCAEAE" stroke-width="5" stroke-linecap="round" />`;
-            const startDot = `<circle cx="${line.sX}%" cy="${line.sY}%" r="5" fill="#111" />`;
-            const endDot = `<circle cx="${line.eX}%" cy="${line.eY}%" r="5" fill="#111" />`;
+            svgLayer.insertAdjacentHTML('beforeend', svgLine);
 
-            svgLayer.insertAdjacentHTML('beforeend', svgLine + startDot + endDot);
+            // Чтобы подписи не прыгали, используем transform: translate(-50%, -50%)
+            // И убедись, что они привязаны к процентам (line.mX и line.mY у тебя уже в процентах)
+            const text = `${line.letter}: ${document.getElementById('input-size-' + line.letter.toLowerCase()).value || '—'} см`;
 
-            const valueInput = document.getElementById(`input-size-${line.letter.toLowerCase()}`);
-            const text = `${line.letter}: ${valueInput && valueInput.value ? valueInput.value : '___'} см`;
-
-            const labelHtml = `
-                    <div style="position: absolute; top: ${line.mY}%; left: ${line.mX}%; transform: translate(-50%, -50%);
-                                background: rgba(255,255,255,0.95); border: 1.5px solid #111; padding: 4px 10px;
-                                border-radius: 4px; font-family: 'Montserrat', Arial; font-size: 14px; font-weight: bold;
-                                color: #111; white-space: nowrap; pointer-events: auto;">
-                        ${text}
-                    </div>`;
-            labelsContainer.insertAdjacentHTML('beforeend', labelHtml);
+            labelsContainer.insertAdjacentHTML('beforeend', `
+                <div style="position: absolute; top: ${line.mY}%; left: ${line.mX}%;
+                            transform: translate(-50%, -50%); pointer-events: none;
+                            background: rgba(255,255,255,0.9); border: 1px solid #111; padding: 2px 6px; border-radius: 4px; font-size: 12px; font-weight: bold;">
+                    ${text}
+                </div>`);
         });
     }
 

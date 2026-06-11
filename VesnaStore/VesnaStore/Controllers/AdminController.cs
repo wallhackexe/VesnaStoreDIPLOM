@@ -139,7 +139,7 @@ namespace VesnaStore.Controllers
                 await _context.SaveChangesAsync();
 
                 TempData["Success"] = "Товар успешно добавлен!";
-                return RedirectToAction(nameof(Index));
+                return RedirectToAction(nameof(Create));
             }
 
             ViewBag.Categories = await _context.Categories.ToListAsync();
@@ -463,6 +463,18 @@ namespace VesnaStore.Controllers
             return Json(new { success = false, message = "Отзыв не найден" });
         }
 
+        [HttpPost]
+        public async Task<IActionResult> DeleteMedia(int id)
+        {
+            var media = await _context.MediaFiles.FindAsync(id);
+            if (media != null)
+            {
+                _context.MediaFiles.Remove(media);
+                await _context.SaveChangesAsync();
+                return Json(new { success = true });
+            }
+            return Json(new { success = false, message = "Файл не найден" });
+        }
         // --- УТИЛИТА ДЛЯ ЗАГРУЗКИ IMGBB ---
         private async Task<string> UploadToImgBBAndCleanUp(string imageSource)
         {

@@ -1,0 +1,815 @@
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfoInputs.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfo.cs
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.CoreCompileInputs.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cs
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.runtime.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.endpoints.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.exe
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.deps.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.runtimeconfig.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\bundle\VesnaStore.styles.css
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\projectbundle\VesnaStore.bundle.scp.css
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\81bf9e09mj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6n2in213hy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\hxtfm7s076-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vsxv9wzkiz-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\fwzs072fhc-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xpxy9i93e4-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\uehg222yye-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5o99nw1lxp-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gknvhr64j8-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pyld4beq2e-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\yglpxh2y67-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\811cfzmxh7-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\7phzmhpkif-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ts1uj56xk4-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\02ap0g10yg-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\h45rg6dex7-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0xmoh3z1e4-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ipdjenj3lj-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4l1p7ba94k-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\op0bt1pjnb-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0blfl2oh3o-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pi4dge9qy6-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wqdmm48fh3-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gvahoi31e9-{0}-06098lyss8-06098lyss8.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\snd7j5iwas-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\lingtzifa1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wkvk91yxvv-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\x8r8rlb4xw-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g0b5bxuaeo-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\9cxiluzl8d-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\8vzko3ceqe-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5xwh17thtb-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tg16zv0ncf-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\3w99ecy74a-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q6jsru4jda-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zu36xce2bi-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q5xz7h2usa-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n8dwrg7eoy-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xkpqkscf00-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n0skpli9hs-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\t1xf498d7h-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\08xpd6qw39-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\nby3806mvr-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\eeuq0vvw20-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tvhiz193bz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tlkliisgk4-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\llqmdu41a4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\e5ln87otdu-{0}-356vix0kms-356vix0kms.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vyltiuw5dg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\dw0edt8ykd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\urmuqywm5b-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\jipu8fjwsz-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\bals2i0qrf-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g515yz0t1s-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\quzpneb2i9-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0927qzgd0q-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6144b2kzm1-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\20chsbte43-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gkb204rl8h-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ebkii2ola4-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\f1qebmwml8-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zkrlyerw0b-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\refint\VesnaStore.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.genruntimeconfig.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\ref\VesnaStore.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.AssemblyReference.cache
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Humanizer.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.Up2Date
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4va4fcirb9-{0}-upptc6a0km-upptc6a0km.gz
+C:\Users\foget\source\repos\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wsuvwxjwzc-{0}-94uxkdcy84-94uxkdcy84.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.endpoints.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.runtime.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.exe
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.deps.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.runtimeconfig.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Humanizer.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.AssemblyReference.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfoInputs.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfo.cs
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.CoreCompileInputs.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cs
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\bundle\VesnaStore.styles.css
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\projectbundle\VesnaStore.bundle.scp.css
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\81bf9e09mj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6n2in213hy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\hxtfm7s076-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vsxv9wzkiz-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\fwzs072fhc-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xpxy9i93e4-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\uehg222yye-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5o99nw1lxp-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gknvhr64j8-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pyld4beq2e-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\yglpxh2y67-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\811cfzmxh7-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\7phzmhpkif-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ts1uj56xk4-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\02ap0g10yg-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\h45rg6dex7-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0xmoh3z1e4-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ipdjenj3lj-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4l1p7ba94k-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\op0bt1pjnb-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0blfl2oh3o-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pi4dge9qy6-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wqdmm48fh3-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gvahoi31e9-{0}-06098lyss8-06098lyss8.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\snd7j5iwas-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\lingtzifa1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wkvk91yxvv-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\x8r8rlb4xw-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g0b5bxuaeo-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\9cxiluzl8d-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\8vzko3ceqe-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5xwh17thtb-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tg16zv0ncf-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\3w99ecy74a-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q6jsru4jda-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zu36xce2bi-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q5xz7h2usa-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n8dwrg7eoy-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xkpqkscf00-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n0skpli9hs-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\t1xf498d7h-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\08xpd6qw39-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\nby3806mvr-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\eeuq0vvw20-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tvhiz193bz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tlkliisgk4-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\llqmdu41a4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\e5ln87otdu-{0}-356vix0kms-356vix0kms.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vyltiuw5dg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\dw0edt8ykd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\urmuqywm5b-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\jipu8fjwsz-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\bals2i0qrf-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g515yz0t1s-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\quzpneb2i9-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0927qzgd0q-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6144b2kzm1-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\20chsbte43-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gkb204rl8h-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ebkii2ola4-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\f1qebmwml8-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zkrlyerw0b-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.Up2Date
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\refint\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.genruntimeconfig.cache
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\ref\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\d2s9bvgip6-{0}-dzcjxcnwua-dzcjxcnwua.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4va4fcirb9-{0}-rlx15hmjkm-rlx15hmjkm.gz
+C:\Users\foget\Desktop\Диплом\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wsuvwxjwzc-{0}-mtd9mxsv71-mtd9mxsv71.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.endpoints.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.runtime.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.exe
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.deps.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.runtimeconfig.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Humanizer.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.AssemblyReference.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfoInputs.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfo.cs
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.CoreCompileInputs.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cs
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\bundle\VesnaStore.styles.css
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\projectbundle\VesnaStore.bundle.scp.css
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\d2s9bvgip6-{0}-dzcjxcnwua-dzcjxcnwua.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4va4fcirb9-{0}-rlx15hmjkm-rlx15hmjkm.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\81bf9e09mj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wsuvwxjwzc-{0}-mtd9mxsv71-mtd9mxsv71.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6n2in213hy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\hxtfm7s076-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vsxv9wzkiz-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\fwzs072fhc-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xpxy9i93e4-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\uehg222yye-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5o99nw1lxp-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gknvhr64j8-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pyld4beq2e-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\yglpxh2y67-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\811cfzmxh7-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\7phzmhpkif-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ts1uj56xk4-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\02ap0g10yg-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\h45rg6dex7-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0xmoh3z1e4-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ipdjenj3lj-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4l1p7ba94k-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\op0bt1pjnb-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0blfl2oh3o-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pi4dge9qy6-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wqdmm48fh3-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gvahoi31e9-{0}-06098lyss8-06098lyss8.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\snd7j5iwas-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\lingtzifa1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wkvk91yxvv-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\x8r8rlb4xw-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g0b5bxuaeo-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\9cxiluzl8d-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\8vzko3ceqe-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5xwh17thtb-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tg16zv0ncf-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\3w99ecy74a-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q6jsru4jda-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zu36xce2bi-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q5xz7h2usa-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n8dwrg7eoy-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xkpqkscf00-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n0skpli9hs-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\t1xf498d7h-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\08xpd6qw39-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\nby3806mvr-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\eeuq0vvw20-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tvhiz193bz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tlkliisgk4-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\llqmdu41a4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\e5ln87otdu-{0}-356vix0kms-356vix0kms.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vyltiuw5dg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\dw0edt8ykd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\urmuqywm5b-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\jipu8fjwsz-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\bals2i0qrf-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g515yz0t1s-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\quzpneb2i9-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0927qzgd0q-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6144b2kzm1-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\20chsbte43-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gkb204rl8h-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ebkii2ola4-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\f1qebmwml8-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zkrlyerw0b-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.Up2Date
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\refint\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.genruntimeconfig.cache
+C:\Users\foget\Desktop\Диплом\Новая папка (3)\VesnaStore\VesnaStore\obj\Debug\net10.0\ref\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\appsettings.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.endpoints.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.staticwebassets.runtime.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.exe
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.deps.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.runtimeconfig.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Humanizer.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.AssemblyReference.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfoInputs.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.AssemblyInfo.cs
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.CoreCompileInputs.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.RazorAssemblyInfo.cs
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\bundle\VesnaStore.styles.css
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\scopedcss\projectbundle\VesnaStore.bundle.scp.css
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\d2s9bvgip6-{0}-dzcjxcnwua-dzcjxcnwua.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4va4fcirb9-{0}-rlx15hmjkm-rlx15hmjkm.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\81bf9e09mj-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6n2in213hy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\hxtfm7s076-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vsxv9wzkiz-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\fwzs072fhc-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xpxy9i93e4-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\uehg222yye-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5o99nw1lxp-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gknvhr64j8-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pyld4beq2e-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\yglpxh2y67-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\811cfzmxh7-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\7phzmhpkif-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ts1uj56xk4-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\02ap0g10yg-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\h45rg6dex7-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0xmoh3z1e4-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ipdjenj3lj-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\4l1p7ba94k-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\op0bt1pjnb-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0blfl2oh3o-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\pi4dge9qy6-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wqdmm48fh3-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gvahoi31e9-{0}-06098lyss8-06098lyss8.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\snd7j5iwas-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\lingtzifa1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wkvk91yxvv-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\x8r8rlb4xw-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g0b5bxuaeo-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\9cxiluzl8d-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\8vzko3ceqe-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\5xwh17thtb-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tg16zv0ncf-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\3w99ecy74a-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q6jsru4jda-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zu36xce2bi-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\q5xz7h2usa-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n8dwrg7eoy-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\xkpqkscf00-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\n0skpli9hs-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\t1xf498d7h-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\08xpd6qw39-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\nby3806mvr-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\eeuq0vvw20-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tvhiz193bz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\tlkliisgk4-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\llqmdu41a4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\e5ln87otdu-{0}-356vix0kms-356vix0kms.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\vyltiuw5dg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\dw0edt8ykd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\urmuqywm5b-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\jipu8fjwsz-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\bals2i0qrf-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\g515yz0t1s-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\quzpneb2i9-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\0927qzgd0q-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\6144b2kzm1-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\20chsbte43-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\gkb204rl8h-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\ebkii2ola4-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\f1qebmwml8-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\zkrlyerw0b-{0}-mi0po2g04x-mi0po2g04x.gz
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.csproj.Up2Date
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\refint\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.pdb
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\VesnaStore.genruntimeconfig.cache
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\ref\VesnaStore.dll
+C:\Users\foget\Desktop\Диплом\ВОССТАНОВЛЕННЫЙ\VesnaStore\VesnaStore\obj\Debug\net10.0\compressed\wsuvwxjwzc-{0}-1me4swonf0-1me4swonf0.gz

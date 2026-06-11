@@ -893,7 +893,6 @@ body {
     .sidebar-overlay.show {
         display: block;
     }
-
     /* Мобильная таблица для ЗАКАЗОВ */
     .orders-card .admin-table thead {
         display: none;

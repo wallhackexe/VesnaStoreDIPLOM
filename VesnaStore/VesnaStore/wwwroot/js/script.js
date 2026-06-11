@@ -636,7 +636,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
                         const mainImg = card.querySelector('img') ? card.querySelector('img').src : "";
                         const addImgs = card.dataset.additional || "";
+                        // Берем все картинки, кроме последней (инфографики)
                         const allImages = [mainImg, ...addImgs.split(/[\n\r,]+/).filter(url => url.trim() !== "")];
+                        allImages.pop();
 
                         const container = document.getElementById('v2-slides');
                         const dotsContainer = document.getElementById('v2-dots');
@@ -649,6 +651,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                                 container.insertAdjacentHTML('beforeend', `<img src="${url}" style="width:100%; height:100%; object-fit:cover; flex-shrink:0;">`);
                                 dotsContainer.insertAdjacentHTML('beforeend', `<div class="dot" style="width:8px; height:8px; border-radius:50%; background:#ccc; cursor:pointer;"></div>`);
                             });
+                            drawModalLines(card);
                         }
 
                         currentSlide = 0; totalSlides = allImages.length;
@@ -811,6 +814,43 @@ window.handleReviewSelection = function (products) {
     }
 };
 
+function drawModalLines(card) {
+    const container = document.getElementById('v2-slides');
+    const img = container.lastElementChild;
+    if (!img || img.tagName !== 'IMG') return;
+
+    // Очистим старые линии, если они вдруг остались
+    const existing = container.querySelector('#modal-wrapper');
+    if (existing) existing.remove();
+
+    const wrapper = document.createElement('div');
+    wrapper.id = 'modal-wrapper';
+    wrapper.style.cssText = "position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none;";
+    wrapper.innerHTML = `<svg id="modal-svg" style="width:100%; height:100%;"></svg><div id="modal-labels"></div>`;
+    img.parentNode.appendChild(wrapper);
+
+    const svg = wrapper.querySelector('#modal-svg');
+    const labels = wrapper.querySelector('#modal-labels');
+
+    ['a', 'b', 'c'].forEach(l => {
+        // Формируем ключи, которые в HTML: sxa, sya, exa, eya...
+        const sx = card.dataset['sx' + l];
+        const ex = card.dataset['ex' + l];
+
+        if (!sx || sx === "0" || !ex || ex === "0") return;
+
+        svg.insertAdjacentHTML('beforeend', `
+            <line x1="${sx}%" y1="${card.dataset['sy' + l]}%" 
+                  x2="${ex}%" y2="${card.dataset['ey' + l]}%" 
+                  stroke="#DCAEAE" stroke-width="4" stroke-dasharray="6,6" />
+        `);
+        labels.insertAdjacentHTML('beforeend', `
+            <div style="position:absolute; top:${card.dataset['my' + l]}%; left:${card.dataset['mx' + l]}%; 
+            transform:translate(-50%,-50%); background:white; border:1px solid #000; padding:2px 5px; font-size:12px; font-weight:bold;">
+            ${l.toUpperCase()}: ${card.dataset['val' + l] || ''} см</div>
+        `);
+    });
+}
 // 2. Сама форма отзыва (с ImgBB загрузкой)
 window.openReviewModal = function (productId, productName) {
     Swal.fire({
